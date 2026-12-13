@@ -18,9 +18,10 @@ Laravel • PHP • Next.js • TypeScript • JavaScript • Tailwind CSS • P
 
 | Proyek | Deskripsi | Teknologi |
 | --- | --- | --- |
-| [NU Cilongok](https://nu-cilongok.vercel.app) | Website organisasi dengan berita, agenda, galeri, struktur pengurus, infak, aspirasi, dan kartu anggota | Laravel, Supabase, Tailwind CSS |
-| [Landfield Outdoor](https://demo-outdoorr.vercel.app) | Website rental perlengkapan outdoor dengan katalog produk dan alur pemesanan | Next.js, TypeScript, PostgreSQL |
-| [Rekomendasi Gadget](https://rekomendasi-gadget.vercel.app) | Aplikasi rekomendasi gadget berdasarkan kebutuhan dan anggaran | Next.js, TypeScript |
+| [NU Cilongok](https://nu-cilongok.vercel.app) ([repo](https://github.com/webzeta/nu-cilongok)) | Website organisasi dengan berita, agenda, galeri, struktur pengurus, infak, aspirasi, dan kartu anggota | Laravel, Supabase, Tailwind CSS |
+| [Landfield Outdoor](https://demo-outdoorr.vercel.app) ([repo](https://github.com/webzeta/landfield-outdoor)) | Website rental perlengkapan outdoor dengan katalog produk dan alur pemesanan | Next.js, TypeScript, PostgreSQL |
+| [TaskMate](https://task-app-webzeta.vercel.app) ([repo](https://github.com/webzeta/task-app)) | Aplikasi pencatat tugas pelajar dengan pemisah tugas sekolah/pribadi dan ekspor ke WhatsApp | Next.js, React, Tailwind CSS |
+| [Rekomendasi Gadget](https://rekomendasi-gadget.vercel.app) ([repo](https://github.com/webzeta/rekomendasi-gadget)) | Aplikasi rekomendasi gadget berdasarkan kebutuhan dan anggaran | Next.js, JavaScript |
 
 ## Kontak
 
